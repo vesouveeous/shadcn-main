@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "price": 129.99,
+    "category": "Electronics",
+    "created_at": "2025-10-15T09:45:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Cotton Oversized Hoodie",
+    "price": 42.5,
+    "category": "Clothing",
+    "created_at": "2025-10-16T11:20:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Modern LED Desk Lamp",
+    "price": 58,
+    "category": "Home & Living",
+    "created_at": "2025-10-17T08:10:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Stainless Steel Water Bottle 1L",
+    "price": 25.99,
+    "category": "Outdoor",
+    "created_at": "2025-10-18T10:55:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "“The Art of Thinking Clearly” Book",
+    "price": 18.75,
+    "category": "Books",
+    "created_at": "2025-10-19T13:40:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Smart Fitness Band Pro",
+    "price": 69.49,
+    "category": "Electronics",
+    "created_at": "2025-10-20T12:15:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "Wooden Toy Train Set",
+    "price": 33.9,
+    "category": "Toys",
+    "created_at": "2025-10-21T09:05:00.000Z"
+  },
+  {
+    "id": 10,
+    "name": "Ergonomic Office Chair",
+    "price": 199,
+    "category": "Home & Living",
+    "created_at": "2025-10-22T14:25:00.000Z"
+  },
+  {
+    "id": 11,
+    "name": "Slim Fit Denim Jeans",
+    "price": 54.2,
+    "category": "Clothing",
+    "created_at": "2025-10-23T16:30:00.000Z"
+  },
+  {
+    "id": 12,
+    "name": "Portable Bluetooth Speaker",
+    "price": 79.99,
+    "category": "Electronics",
+    "created_at": "2025-10-24T17:00:00.000Z"
+  }
+]
